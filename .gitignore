@@ -1,0 +1,33 @@
+# Simulation outputs
+*.vcd
+*.fst
+*.wlf
+*.log
+*.jou
+*.pb
+*.str
+
+# Vivado files
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+*.gen/
+*.bit
+*.ltx
+
+# Quartus files
+*.qpf
+*.qsf
+*.sof
+*.pof
+db/
+incremental_db/
+output_files/
+
+# OS files
+.DS_Store
+Thumbs.db

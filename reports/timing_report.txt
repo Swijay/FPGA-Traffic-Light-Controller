@@ -1,0 +1,25 @@
+Timing Report - FPGA-Based Traffic Light Controller
+
+Tool Used:
+- Vivado / Yosys / Quartus
+
+Current Status:
+- Functional simulation completed.
+- Timing report will be generated after synthesis and implementation.
+
+Target Clock:
+- Example FPGA clock: 100 MHz
+- Clock period: 10 ns
+
+Timing checks:
+1. Setup time analysis
+2. Hold time analysis
+3. Clock-to-output delay
+4. Maximum frequency estimation
+5. Critical path analysis
+
+Expected Result:
+The design is simple FSM-based control logic, so it is expected to meet timing easily on common FPGA boards such as Basys 3, Nexys A7, Cyclone, or iCE40.
+
+Note:
+This file will be updated after running implementation/place-and-route in an FPGA tool.

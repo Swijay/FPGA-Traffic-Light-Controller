@@ -1,0 +1,26 @@
+Synthesis Report - FPGA-Based Traffic Light Controller
+
+Tool Used:
+- Vivado / Yosys / Quartus
+
+Current Status:
+- RTL design completed.
+- Functional simulation completed using Icarus Verilog and GTKWave.
+- Synthesis report will be generated after running FPGA synthesis.
+
+Expected synthesis checks:
+1. No syntax errors
+2. No latch inference
+3. FSM detected correctly
+4. Flip-flop/register usage
+5. LUT/resource utilization
+6. Timing constraints applied
+
+Main RTL Module:
+traffic_light_controller.sv
+
+Top Module for FPGA:
+traffic_light_top.sv
+
+Note:
+This file will be updated after synthesis is performed on an FPGA tool such as Xilinx Vivado, Intel Quartus, or Yosys.
